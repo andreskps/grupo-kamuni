@@ -3,6 +3,9 @@
     "banner-custom": {
       "type": "banner-custom",
     },
+    "brands":{
+      "type": "brands"
+    },
     "rich_text": {
       "type": "rich-text",
       "blocks": {
@@ -158,6 +161,7 @@
   },
   "order": [
     "banner-custom",
+    "brands",
     "rich_text",
     "featured_collection",
     "collage",
