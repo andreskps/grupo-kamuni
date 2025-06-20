@@ -4,8 +4,8 @@
     "theme_name": "Dawn",
     "theme_version": "15.3.0",
     "theme_author": "Shopify",
-    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
-    "theme_support_url": "https://support.shopify.com/"
+    "theme_documentation_url": "https:\/\/help.shopify.com\/manual\/online-store\/themes",
+    "theme_support_url": "https:\/\/support.shopify.com\/"
   },
   {
     "name": "t:settings_schema.logo.name",
@@ -1461,10 +1461,22 @@
         "label": "Fuente principal del sitio (body)",
         "default": "cabo-rounded",
         "options": [
-          { "value": "cabo-rounded", "label": "Cabo Rounded" },
-          { "value": "helvetica", "label": "Helvetica" },
-          { "value": "mermaid", "label": "Mermaid" },
-          { "value": "rounded-elegance", "label": "Rounded Elegance" }
+          {
+            "value": "cabo-rounded",
+            "label": "Cabo Rounded"
+          },
+          {
+            "value": "helvetica",
+            "label": "Helvetica"
+          },
+          {
+            "value": "mermaid",
+            "label": "Mermaid"
+          },
+          {
+            "value": "rounded-elegance",
+            "label": "Rounded Elegance"
+          }
         ]
       },
       {
@@ -1473,10 +1485,22 @@
         "label": "Fuente para títulos (headings)",
         "default": "cabo-rounded",
         "options": [
-          { "value": "cabo-rounded", "label": "Cabo Rounded" },
-          { "value": "helvetica", "label": "Helvetica" },
-          { "value": "mermaid", "label": "Mermaid" },
-          { "value": "rounded-elegance", "label": "Rounded Elegance" }
+          {
+            "value": "cabo-rounded",
+            "label": "Cabo Rounded"
+          },
+          {
+            "value": "helvetica",
+            "label": "Helvetica"
+          },
+          {
+            "value": "mermaid",
+            "label": "Mermaid"
+          },
+          {
+            "value": "rounded-elegance",
+            "label": "Rounded Elegance"
+          }
         ]
       }
     ]
