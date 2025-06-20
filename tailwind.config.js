@@ -1,22 +1,31 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./**/*.liquid",
-    "./src/**/*.{js,css}"
+    './layout/*.liquid',
+    './templates/**/*.liquid',
+    './sections/**/*.liquid',
+    './snippets/**/*.liquid',
+    './assets/*.js',
+    './assets/*.css', // Incluye archivos CSS personalizados
   ],
   theme: {
     extend: {
       colors: {
-        primary: '#D97706', // Ámbar (ejemplo)
-        secondary: '#4B5563', // Gris oscuro
-        crema: '#FFF6E5',
-        chocolate: '#4E342E',
+        'kamuni-brown': '#61442C',
+        'kamuni-turquoise': '#00928B',
+        'kamuni-coral': '#E53B58',
+        'kamuni-gold': '#F2A414',
+        'kamuni-aqua': '#9CD9CA',
+        'white': '#FFFFFF',
+        ' black': '#000000',
       },
       fontFamily: {
-        sans: ['"Inter"', 'sans-serif'],
-        logo: ['"Playfair Display"', 'serif'],
+        'cabo-rounded': ['"Cabo Rounded"', 'sans-serif'],
+        'helvetica': ['Helvetica', 'sans-serif'],
+        'mermaid': ['Mermaid', 'serif'],
+        'rounded-elegance': ['"Rounded Elegance"', 'sans-serif'],
       },
     },
   },
   plugins: [],
-}
+};
