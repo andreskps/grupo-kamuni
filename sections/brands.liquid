@@ -1,0 +1,150 @@
+<section class="w-full py-14 bg-white">
+  <div class="max-w-screen-xl mx-auto px-4 md:px-8">
+    {% if section.settings.titulo != blank %}
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">
+        {{ section.settings.titulo }}
+      </h2>
+    {% endif %}
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      {% for block in section.blocks %}
+        <div class="w-full max-w-full mx-auto group">
+          <a href="{{ block.settings.link | default: '#' }}" class="block">
+            <div class="relative overflow-hidden rounded-xl border border-amber-900/10 bg-gradient-to-br from-white to-gray-50 shadow-md transition-all duration-500 ease-out min-h-[360px] md:min-h-[420px] md:hover:shadow-lg md:hover:-translate-y-1 md:hover:scale-[1.01]">
+              <div
+                class="absolute inset-0 bg-gradient-to-br from-white/50 via-transparent to-transparent opacity-50 transition-opacity duration-500 md:group-hover:opacity-80"
+              ></div>
+
+              <div class="relative aspect-[4/3] p-6 md:p-10 flex items-center justify-center">
+                {% if block.settings.imagen != blank %}
+                  {{
+                    block.settings.imagen
+                    | image_url: width: 800, height: 600, crop: 'center'
+                    | image_tag:
+                      class: 'object-contain w-full max-h-[400px] drop-shadow-sm transition-transform duration-500 ease-out md:group-hover:scale-105',
+                      alt: block.settings.titulo,
+                      loading: 'lazy'
+                  }}
+                {% endif %}
+              </div>
+
+              {% if block.settings.texto_boton != blank %}
+                <div class="pb-6 px-6 text-center">
+                  <a
+                    href="{{ block.settings.link | default: '#' }}"
+                    class="inline-flex items-center gap-2 text-2xl font-semibold text-amber-800 hover:text-amber-900 transition-all duration-200 group/link"
+                  >
+                    <span class="relative">
+                      {{ block.settings.texto_boton }}
+                      <span
+                        class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-800 transition-all duration-300 group-hover/link:w-full"
+                      ></span>
+                    </span>
+                    <span class="text-amber-800 group-hover/link:translate-x-1 transition-transform duration-200">→</span>
+                  </a>
+                </div>
+              {% endif %}
+            </div>
+          </a>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Categorías Modernas",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "titulo",
+      "label": "Título principal",
+      "default": "Explora nuestras marcas"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "categoria",
+      "name": "Categoría",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "imagen",
+          "label": "Imagen de la categoría"
+        },
+        {
+          "type": "text",
+          "id": "titulo",
+          "label": "Título",
+          "default": "Nombre de la categoría"
+        },
+        {
+          "type": "color",
+          "id": "titulo_color",
+          "label": "Color del título",
+          "default": "#111111"
+        },
+        {
+          "type": "text",
+          "id": "descripcion",
+          "label": "Descripción",
+          "default": "Una breve descripción de esta categoría."
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Enlace del botón"
+        },
+        {
+          "type": "text",
+          "id": "texto_boton",
+          "label": "Texto del botón",
+          "default": "Ver más"
+        },
+        {
+          "type": "select",
+          "id": "color_boton",
+          "label": "Color del botón",
+          "default": "kamuni-coral",
+          "options": [
+            { "value": "kamuni-coral", "label": "Kamuni Coral" },
+            { "value": "kamuni-turquoise", "label": "Kamuni Turquesa" },
+            { "value": "kamuni-gold", "label": "Kamuni Dorado" }
+          ]
+        }
+      ]
+    }
+  ],
+  "max_blocks": 2,
+  "presets": [
+    {
+      "name": "Dos Categorías Kamuni",
+      "blocks": [
+        {
+          "type": "categoria",
+          "settings": {
+            "titulo": "Marquillos",
+            "descripcion": "Barquillos rellenos y alfajores para todos los gustos.",
+            "texto_boton": "Ver Marquillos",
+            "link": "/collections/marquillos",
+            "color_boton": "kamuni-coral"
+          }
+        },
+        {
+          "type": "categoria",
+          "settings": {
+            "titulo": "Sweet Cacao",
+            "descripcion": "Delicias de chocolate premium con frutos y nueces.",
+            "texto_boton": "Ver Sweet Cacao",
+            "link": "/collections/sweet-cacao",
+            "color_boton": "kamuni-turquoise"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
