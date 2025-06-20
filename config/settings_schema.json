@@ -1451,5 +1451,34 @@
         "default": "scheme-1"
       }
     ]
+  },
+  {
+    "name": "Fuentes de marca Kamuni",
+    "settings": [
+      {
+        "type": "select",
+        "id": "brand_body_font",
+        "label": "Fuente principal del sitio (body)",
+        "default": "cabo-rounded",
+        "options": [
+          { "value": "cabo-rounded", "label": "Cabo Rounded" },
+          { "value": "helvetica", "label": "Helvetica" },
+          { "value": "mermaid", "label": "Mermaid" },
+          { "value": "rounded-elegance", "label": "Rounded Elegance" }
+        ]
+      },
+      {
+        "type": "select",
+        "id": "brand_heading_font",
+        "label": "Fuente para títulos (headings)",
+        "default": "cabo-rounded",
+        "options": [
+          { "value": "cabo-rounded", "label": "Cabo Rounded" },
+          { "value": "helvetica", "label": "Helvetica" },
+          { "value": "mermaid", "label": "Mermaid" },
+          { "value": "rounded-elegance", "label": "Rounded Elegance" }
+        ]
+      }
+    ]
   }
 ]
