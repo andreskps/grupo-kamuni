@@ -1,0 +1,317 @@
+/* Kamuni Product Card - Modern & Minimalist Design */
+
+.kamuni-product-card {
+  position: relative;
+  background: white;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card Variants */
+.kamuni-product-card--minimal {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.kamuni-product-card--elevated {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.kamuni-product-card--outlined {
+  border: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+.kamuni-product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15), 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Container */
+.kamuni-product-card__image-container {
+  position: relative;
+  overflow: hidden;
+  background: #f8fffe; /* Very light tint of kamuni-turquoise */
+}
+
+.kamuni-product-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.kamuni-product-card__image--secondary {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.kamuni-product-card:hover .kamuni-product-card__image--primary {
+  transform: scale(1.05);
+}
+
+.kamuni-product-card:hover .kamuni-product-card__image--secondary {
+  opacity: 1;
+}
+
+/* Badges */
+.kamuni-product-card__badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+}
+
+.kamuni-product-card__badge-item {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  margin-bottom: 0.25rem;
+}
+
+.kamuni-product-card__badge--sale {
+  background: #E53B58; /* kamuni-coral */
+  color: white;
+}
+
+.kamuni-product-card__badge--sold-out {
+  background: #61442C; /* kamuni-brown */
+  color: white;
+}
+
+.kamuni-product-card__badge--new {
+  background: #9CD9CA; /* kamuni-aqua */
+  color: #61442C; /* kamuni-brown text */
+}
+
+/* Content */
+.kamuni-product-card__content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.kamuni-product-card__vendor {
+  font-size: 0.75rem;
+  color: #00928B; /* kamuni-turquoise */
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: 600;
+}
+
+.kamuni-product-card__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+  font-family: 'Cabo Rounded', sans-serif;
+  text-decoration: none;
+  display: block;
+}
+
+.kamuni-product-card__title:hover {
+  color: #00928B; /* kamuni-turquoise */
+}
+
+/* Rating */
+.kamuni-product-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.kamuni-product-card__stars {
+  display: flex;
+  gap: 0.125rem;
+}
+
+.kamuni-product-card__star {
+  width: 1rem;
+  height: 1rem;
+  color: #F2A414; /* kamuni-gold */
+}
+
+.kamuni-product-card__star--empty {
+  color: #e5e7eb;
+}
+
+.kamuni-product-card__rating-text {
+  font-size: 0.75rem;
+  color: #61442C; /* kamuni-brown */
+}
+
+/* Price */
+.kamuni-product-card__price-container {
+  margin-bottom: 1rem;
+}
+
+.kamuni-product-card__price {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #61442C; /* kamuni-brown */
+  font-family: 'Helvetica', sans-serif;
+}
+
+.kamuni-product-card__compare-price {
+  font-size: 0.875rem;
+  color: #6b7280;
+  text-decoration: line-through;
+  margin-left: 0.5rem;
+}
+
+/* Quick Add Button */
+.kamuni-product-card__quick-add {
+  background: #00928B; /* kamuni-turquoise */
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  font-family: 'Helvetica', sans-serif;
+}
+
+.kamuni-product-card__quick-add:hover {
+  background: #007A73; /* Darker kamuni-turquoise */
+  transform: translateY(-1px);
+}
+
+.kamuni-product-card__quick-add:disabled {
+  background: #6b7280;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Loading State */
+.kamuni-product-card--loading {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .kamuni-product-card__content {
+    padding: 1rem;
+  }
+  
+  .kamuni-product-card__title {
+    font-size: 0.875rem;
+  }
+  
+  .kamuni-product-card__price {
+    font-size: 1rem;
+  }
+  
+  .kamuni-product-card__badge {
+    top: 0.5rem;
+    left: 0.5rem;
+  }
+  
+  .kamuni-product-card__badge-item {
+    font-size: 0.6875rem;
+    padding: 0.1875rem 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .kamuni-product-card__content {
+    padding: 0.75rem;
+  }
+  
+  .kamuni-product-card__quick-add {
+    padding: 0.625rem 1rem;
+    font-size: 0.8125rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .kamuni-product-card {
+    background: #1f2937;
+    border-color: #374151;
+  }
+  
+  .kamuni-product-card__title {
+    color: #f9fafb;
+  }
+  
+  .kamuni-product-card__title:hover {
+    color: #f97316;
+  }
+  
+  .kamuni-product-card__price {
+    color: #f9fafb;
+  }
+  
+  .kamuni-product-card__vendor {
+    color: #9ca3af;
+  }
+  
+  .kamuni-product-card__rating-text {
+    color: #9ca3af;
+  }
+  
+  .kamuni-product-card--outlined {
+    border-color: #4b5563;
+  }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  .kamuni-product-card {
+    border: 2px solid;
+  }
+  
+  .kamuni-product-card__quick-add {
+    border: 2px solid transparent;
+  }
+  
+  .kamuni-product-card__quick-add:focus {
+    outline: 3px solid;
+    outline-offset: 2px;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .kamuni-product-card,
+  .kamuni-product-card__image,
+  .kamuni-product-card__image--secondary,
+  .kamuni-product-card__quick-add {
+    transition: none;
+  }
+  
+  .kamuni-product-card:hover {
+    transform: none;
+  }
+  
+  .kamuni-product-card:hover .kamuni-product-card__image--primary {
+    transform: none;
+  }
+}

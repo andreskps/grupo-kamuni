@@ -178,6 +178,9 @@
         "padding_bottom": 0
       }
     },
+    "kamuni-featured-products": {
+      "type": "kamuni-featured-products",
+    },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
@@ -317,6 +320,7 @@
     "banner-custom",
     "brands",
     "rich_text",
+    "kamuni-featured-products",
     "featured_collection",
     "collage",
     "video",
