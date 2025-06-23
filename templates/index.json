@@ -2,11 +2,151 @@
   "sections": {
     "banner-custom": {
       "type": "banner-custom",
-      "settings": {}
+      "blocks": {
+        "slide_VzYeEL": {
+          "type": "slide",
+          "settings": {
+            "background": "shopify:\/\/shop_images\/UpscaleImage_1_20250613_1.jpg",
+            "heading": "Bienvenido a Grupo Kamuni",
+            "heading_size": "text-5xl md:text-7xl",
+            "heading_color": "text-white",
+            "heading_font": "font-helvetica",
+            "subheading": "Tu subtítulo descriptivo aquí",
+            "subheading_size": "text-lg md:text-xl",
+            "subheading_color": "text-white",
+            "subheading_style": "italic",
+            "subheading_font": "font-helvetica",
+            "button_text": "Ver Marquillos",
+            "button_link": "",
+            "button_color": "kamuni-turquoise",
+            "button_font": "font-mermaid",
+            "button_text_2": "Ver Sweet Cacao",
+            "button_link_2": "",
+            "button_color_2": "kamuni-turquoise",
+            "button_font_2": "font-mermaid"
+          }
+        },
+        "slide_nhCYwR": {
+          "type": "slide",
+          "settings": {
+            "background": "shopify:\/\/shop_images\/ChatGPT_Image_13_jun_2025_02_54_14_p.m..png",
+            "heading": "Sweet Cacao",
+            "heading_size": "text-5xl md:text-7xl",
+            "heading_color": "text-white",
+            "heading_font": "font-cabo-rounded",
+            "subheading": "",
+            "subheading_size": "text-lg md:text-xl",
+            "subheading_color": "text-kamuni-aqua",
+            "subheading_style": "",
+            "subheading_font": "font-helvetica",
+            "button_text": "Ver Productos",
+            "button_link": "",
+            "button_color": "kamuni-turquoise",
+            "button_font": "font-helvetica",
+            "button_text_2": "",
+            "button_link_2": "",
+            "button_color_2": "kamuni-turquoise",
+            "button_font_2": "font-helvetica"
+          }
+        },
+        "slide_7RpXnz": {
+          "type": "slide",
+          "settings": {
+            "background": "shopify:\/\/shop_images\/ChatGPT_Image_13_jun_2025_02_52_43_p.m..png",
+            "heading": "Marquillos",
+            "heading_size": "text-4xl md:text-6xl",
+            "heading_color": "text-white",
+            "heading_font": "font-cabo-rounded",
+            "subheading": "",
+            "subheading_size": "text-lg md:text-xl",
+            "subheading_color": "text-kamuni-aqua",
+            "subheading_style": "",
+            "subheading_font": "font-helvetica",
+            "button_text": "Ver Productos",
+            "button_link": "",
+            "button_color": "kamuni-turquoise",
+            "button_font": "font-helvetica",
+            "button_text_2": "",
+            "button_link_2": "",
+            "button_color_2": "kamuni-turquoise",
+            "button_font_2": "font-helvetica"
+          }
+        }
+      },
+      "block_order": [
+        "slide_VzYeEL",
+        "slide_nhCYwR",
+        "slide_7RpXnz"
+      ],
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 5000,
+        "transition_speed": 800,
+        "transition_effect": "cube"
+      }
     },
     "brands": {
       "type": "brands",
-      "settings": {}
+      "blocks": {
+        "marca_dbphEV": {
+          "type": "marca",
+          "settings": {
+            "imagen": "shopify:\/\/shop_images\/logo-marquillos-800x800.png",
+            "titulo": "Marquillos",
+            "titulo_size": "text-2xl md:text-3xl",
+            "titulo_color": "#61442c",
+            "titulo_font": "font-mermaid",
+            "descripcion": "Una breve descripción de esta marca y sus productos.",
+            "descripcion_size": "text-base md:text-lg",
+            "descripcion_color": "#6b7280",
+            "descripcion_font": "font-helvetica",
+            "texto_boton": "Explorar marca",
+            "link": "",
+            "color_boton": "kamuni-turquoise",
+            "boton_font": "font-helvetica"
+          }
+        },
+        "marca_frJdD6": {
+          "type": "marca",
+          "settings": {
+            "imagen": "shopify:\/\/shop_images\/ChatGPT_Image_14_jun_2025_11_48_27_a.m..png",
+            "titulo": "Sweet Cacao",
+            "titulo_size": "text-2xl md:text-3xl",
+            "titulo_color": "#61442c",
+            "titulo_font": "font-mermaid",
+            "descripcion": "Una breve descripción de esta marca y sus productos.",
+            "descripcion_size": "text-base md:text-lg",
+            "descripcion_color": "#6b7280",
+            "descripcion_font": "font-helvetica",
+            "texto_boton": "Explorar marca",
+            "link": "",
+            "color_boton": "kamuni-turquoise",
+            "boton_font": "font-helvetica"
+          }
+        }
+      },
+      "block_order": [
+        "marca_dbphEV",
+        "marca_frJdD6"
+      ],
+      "settings": {
+        "background_color": "#ffffff",
+        "padding_y": "py-16",
+        "columns_desktop": "2",
+        "columns_mobile": "1",
+        "image_height": "md:h-64",
+        "image_height_mobile": "h-40",
+        "overlay_color_1": "#ffffffe6",
+        "overlay_color_2": "#f8fafcf2",
+        "titulo": "Nuestras Marcas",
+        "titulo_size": "text-4xl md:text-5xl",
+        "titulo_color": "#61442c",
+        "titulo_font": "font-cabo-rounded",
+        "subtitulo": "Descubre las marcas que han conquistado el corazón de nuestros clientes",
+        "subtitulo_size": "text-lg md:text-xl",
+        "subtitulo_color": "#6b7280",
+        "subtitulo_font": "font-helvetica"
+      }
     },
     "rich_text": {
       "type": "rich-text",
@@ -30,9 +170,11 @@
         "text"
       ],
       "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
         "color_scheme": "scheme-1",
         "full_width": true,
-        "padding_top": 40,
+        "padding_top": 4,
         "padding_bottom": 0
       }
     },
@@ -43,13 +185,21 @@
         "products_to_show": 8,
         "title": "Featured products",
         "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
         "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
         "show_view_all": false,
+        "view_all_style": "solid",
         "color_scheme": "scheme-1",
         "image_ratio": "adapt",
+        "image_shape": "default",
         "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
+        "quick_add": "none",
         "columns_mobile": "2",
         "swipe_on_mobile": false,
         "padding_top": 28,
@@ -89,6 +239,7 @@
         "heading_size": "h2",
         "desktop_layout": "left",
         "mobile_layout": "collage",
+        "card_styles": "product-card-wrapper",
         "color_scheme": "scheme-1",
         "padding_top": 36,
         "padding_bottom": 36
@@ -99,6 +250,7 @@
       "settings": {
         "heading": "",
         "heading_size": "h1",
+        "enable_video_looping": false,
         "video_url": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc",
         "description": "",
         "full_width": false,
